@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">ตัวอย่างแผ่นทองสำหรับวัดและศาสนสถาน</title>
+  <desc id="desc">ภาพจำลองแผ่นทองมงคลบนพื้นหลังวัดโทนดำทอง</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#060606"/><stop offset=".55" stop-color="#241204"/><stop offset="1" stop-color="#7A0505"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8B641A"/><stop offset=".28" stop-color="#F7D77A"/><stop offset=".55" stop-color="#D6A740"/><stop offset=".78" stop-color="#FFF1AA"/><stop offset="1" stop-color="#8B641A"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".5"/></filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="148" cy="146" r="126" fill="#D6A740" opacity=".12"/>
+  <path d="M120 410h260v34H120zM150 380h200v30H150zM185 330h130v50H185zM210 260h80v70h-80zM235 112l78 148H157z" fill="#D6A740" opacity=".18"/>
+  <g filter="url(#shadow)">
+    <rect x="430" y="90" width="145" height="330" rx="20" fill="url(#gold)"/>
+    <rect x="449" y="112" width="107" height="286" rx="14" fill="none" stroke="#7B4A0B" stroke-width="4" opacity=".55"/>
+    <path d="M503 150l34 72h-68zM467 298h72v70h-72zM481 266h44v32h-44z" fill="#7B4A0B" opacity=".35"/>
+    <rect x="600" y="122" width="145" height="330" rx="20" fill="url(#gold)"/>
+    <rect x="619" y="144" width="107" height="286" rx="14" fill="none" stroke="#7B4A0B" stroke-width="4" opacity=".55"/>
+    <path d="M672 176l42 92h-84zM638 322h70v74h-70zM654 286h38v36h-38z" fill="#7B4A0B" opacity=".34"/>
+  </g>
+  <g fill="#F7D77A" opacity=".75"><circle cx="112" cy="490" r="4"/><circle cx="790" cy="116" r="5"/><circle cx="836" cy="452" r="3"/></g>
+</svg>

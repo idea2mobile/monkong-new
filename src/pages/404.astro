@@ -1,0 +1,10 @@
+---
+import LegacyLayout from "../layouts/LegacyLayout.astro";
+import { notFoundPage } from "../lib/legacy-pages";
+
+if (!notFoundPage) {
+  throw new Error("The migrated 404 page could not be found.");
+}
+---
+
+<LegacyLayout page={notFoundPage} />

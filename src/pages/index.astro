@@ -1,0 +1,11 @@
+---
+import LegacyLayout from "../layouts/LegacyLayout.astro";
+import { homePage } from "../lib/legacy-pages";
+
+if (!homePage) {
+  throw new Error("The migrated home page could not be found.");
+}
+---
+
+<LegacyLayout page={homePage} />
+

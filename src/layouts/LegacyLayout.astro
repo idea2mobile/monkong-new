@@ -1,0 +1,28 @@
+---
+import type { LegacyPage } from "../lib/legacy-pages";
+
+type Props = {
+  page: LegacyPage;
+};
+
+const { page } = Astro.props;
+---
+
+<!doctype html>
+<html lang={page.lang}>
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async is:inline src="https://www.googletagmanager.com/gtag/js?id=G-72370SLD1J"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-72370SLD1J');
+    </script>
+    <Fragment set:html={page.head} />
+  </head>
+  <body class={page.bodyClass}>
+    <Fragment set:html={page.body} />
+  </body>
+</html>

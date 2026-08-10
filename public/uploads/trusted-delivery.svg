@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">ตัวอย่างการบรรจุและจัดส่ง</title>
+  <desc id="desc">กล่องแผ่นทองมงคลพร้อมแพ็กส่งมอบทั่วประเทศ</desc>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".2" r=".85"><stop stop-color="#7A0505"/><stop offset=".46" stop-color="#1A0707"/><stop offset="1" stop-color="#050505"/></radialGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8B641A"/><stop offset=".27" stop-color="#F7D77A"/><stop offset=".56" stop-color="#D6A740"/><stop offset=".8" stop-color="#FFF2AF"/><stop offset="1" stop-color="#8B641A"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".55"/></filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="124" y="290" width="250" height="150" rx="18" fill="#121212" stroke="#D6A740" stroke-width="4"/>
+    <rect x="392" y="230" width="250" height="210" rx="18" fill="#0B0B0B" stroke="#D6A740" stroke-width="4"/>
+    <rect x="660" y="310" width="178" height="130" rx="18" fill="#151515" stroke="#D6A740" stroke-width="4"/>
+    <rect x="452" y="114" width="130" height="246" rx="18" fill="url(#gold)"/>
+  </g>
+  <path d="M516 170l34 60h-68zM482 264h70" stroke="#704405" stroke-width="9" stroke-linecap="round" fill="none" opacity=".4"/>
+  <path d="M168 266c108-108 232-148 372-120 88 18 154 54 252 32" stroke="#F7D77A" stroke-width="5" fill="none" opacity=".45"/>
+  <g fill="#F7D77A" opacity=".8"><circle cx="164" cy="252" r="5"/><circle cx="788" cy="180" r="5"/><circle cx="842" cy="468" r="4"/></g>
+</svg>

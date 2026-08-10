@@ -1,0 +1,16 @@
+---
+import LegacyLayout from "../layouts/LegacyLayout.astro";
+import { routePages } from "../lib/legacy-pages";
+
+export function getStaticPaths() {
+  return routePages.map((page) => ({
+    params: { path: page.route },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+---
+
+<LegacyLayout page={page} />
+

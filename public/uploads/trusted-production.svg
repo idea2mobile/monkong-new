@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">ตัวอย่างงานผลิตและตรวจคุณภาพ</title>
+  <desc id="desc">ถาดแผ่นทองมงคลเรียงเป็นระเบียบในขั้นตอนตรวจคุณภาพ</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111"/><stop offset=".58" stop-color="#2A2A2A"/><stop offset="1" stop-color="#070707"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8B641A"/><stop offset=".27" stop-color="#F7D77A"/><stop offset=".56" stop-color="#D6A740"/><stop offset=".8" stop-color="#FFF2AF"/><stop offset="1" stop-color="#8B641A"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".48"/></filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect x="120" y="96" width="720" height="408" rx="32" fill="#070707" stroke="#333" stroke-width="8"/>
+  <g filter="url(#shadow)">
+    <rect x="190" y="150" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="330" y="150" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="470" y="150" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="610" y="150" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="260" y="325" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="400" y="325" width="96" height="150" rx="14" fill="url(#gold)"/>
+    <rect x="540" y="325" width="96" height="150" rx="14" fill="url(#gold)"/>
+  </g>
+  <g stroke="#744607" stroke-width="7" opacity=".32" fill="none">
+    <circle cx="238" cy="222" r="28"/><circle cx="378" cy="222" r="28"/><circle cx="518" cy="222" r="28"/><circle cx="658" cy="222" r="28"/>
+    <path d="M308 382h0m140 0h0m140 0h0"/>
+  </g>
+  <path d="M768 366c46 14 72 50 72 94 0 22-24 34-43 22l-86-55c-20-13-13-45 11-48z" fill="#EEE" opacity=".72"/>
+</svg>

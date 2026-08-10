@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://www.xn--42cfa6djr2b8a5d0k0c.com/sitemap.xml
